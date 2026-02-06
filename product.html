@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./product.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <section class="products">
+        <h1>Məhsullarımız</h1>
+        <div class="productBtns">
+            <button class="productBtn1" data-tag="all">Hamısı</button>
+            <button class="productBtn2" data-tag="tools">Alətlər</button>
+            <button class="productBtn3" data-tag="ingredients">Ərzaqlar</button>
+        </div>
+        <div class="product-list" id="product-list">
+            <!-- Məhsullar burada dinamik olaraq yüklənəcək -->
+        </div>
+        <template id="cardTemplate">
+            <div class="card">
+                <img src="" alt="Məhsul şəkli">
+                <div class="card-content">
+                    <h3 class="title"></h3>
+                    <p class="text"></p>
+                    <div><span class="price"></span></div>
+                    <button class="addBtn" >Əlavə et</button>
+                </div>
+            </div>
+        </template>
+        <!-- Səbət düyməsi -->
+        <button class="cart-btn" id="cartToggleBtn">
+            <svg xmlns="http://www.w3.org/2000/svg" class="cart-icon" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="32"
+                height="32">
+                <circle cx="9" cy="21" r="1"></circle>
+                <circle cx="20" cy="21" r="1"></circle>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+            </svg>
+            <span id="cart-count" class="cart-count">0</span>
+        </button>
+
+        <!-- Sebet gorunusu -->
+        <div class="cart-popup" id="cartPopup">
+            <div class="cart-header">
+                <h2>Səbət</h2>
+                <button id="closeCart" class="close-btn">✖</button>
+            </div>
+            <div id="cart-items">
+            </div>
+            <hr>
+            <p><strong>Ümumi qiymət:</strong> <span id="total-price">0</span> AZN</p>
+        </div>
+
+   
+
+    </section>
+
+
+    <script src="script_product.js"></script>
+</body>
+
+</html>

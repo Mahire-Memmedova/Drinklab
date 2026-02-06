@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <header>
+        <nav>
+            <img src="./ Cocktail Bar Logo.png" alt="">
+
+            <input type="checkbox" id="menuBtn">
+            <label for="menuBtn" class="menuBtn">
+
+                <i class="fas fa-bars"></i>
+            </label>
+            <ul>
+                <li><a href="#home">Ana səhifə</a></li>
+                <li><a href="#oyren"> Öyrən</a></li>
+                <li><a href="#recept">Reseptler</a></li>
+                <li><a href="#career-section">Karyera</a></li>
+                <li><a href="#blog-section">Bloq</a></li>
+                <li><a href="#tools">Alətlər</a></li>
+                <li><a href="#community">İcma</a></li>
+                <li><a href="#products">Məhsullarımız</a></li>
+                <li> <button id="signBtn">Sign in</button></li>
+                <li> <button id="logBtn">Log in</button></li>
+            </ul>
+
+        </nav>
+    </header>
+    <section class="home" id="home">
+        <video autoplay muted loop id="bg-video">
+            <source src="shaker barmen.mp4" type="video/mp4">
+        </video>
+        <div class="overlay" aria-hidden="true"></div>
+        <div class="hero" role="banner">
+            <header class="hero" role="banner">
+                <div class="hero-inner">
+                    <h1>Drink Lab</h1>
+                    <p class="subtitle">
+                        <span>Mix. Learn. Master</span>
+                        <span class="typing" id="type-target" aria-live="polite"></span>
+                    </p>
+
+                    <a class="cta" href="#courses">Kurslara bax</a>
+                    <div class="meta">Reseptlər • Video dərslər • Peşəkar avadanlıqlar</div>
+                </div>
+            </header>
+
+        </div>
+
+
+    </section>
+    <section class="oyren" id="oyren">
+        <div class="card">
+            <div class="cardInner">
+                <div class="cardFront">
+                    <img src="" alt="" class="learnpic">
+                    <h2 class="cardInfo"></h2>
+                </div>
+                <div class="cardBack">
+                    <h2 class="cardInfo"></h2>
+                    <p class="cardText"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="recept">
+        <div id="slider">
+            <div class="slide slide1 ">
+                <a href="./coctail.html">Alkaqollu kokteyller</a>
+            </div>
+            <div class="slide slide2">
+                <a href="./moctail.html">Alkaqolsuz kokteyller</a>
+            </div>
+            <div class="slide slide4">
+                <a href="./smoothy.html">Smoothie & Şirələr</a>
+            </div>
+            <div class="slide slide5">
+                <a href="#">Azərbaycan üslubunda</a>
+            </div>
+            <button class="previous">&lt</button>
+            <button class="next">&gt</button>
+        </div>
+    </section>
+    <section id="career-section">
+        <div class="career">
+            <h2>Karyera və peşə</h2>
+            <p>Peşəni tanı, karyeranı planlaşdır və iş həyatına hazərlaş!</p>
+            <div class="careerButton">
+                <button class="tab active" data-tab="barmen">Barmen kimdir?</button>
+                <button class="tab" data-tab="tips">İş tapmaq üçün ipucları</button>
+                <button class="tab" data-tab="cv">CV şablonları</button>
+                <button class="tab" data-tab="jobs">Vakansiyalar</button>
+            </div>
+        </div>
+        <div class="tab-content active" id="barmen">
+            <h3>🍸 Barmen kimdir?</h3>
+            <p>Barmen — içkiləri hazırlayan, müştərilərlə ünsiyyət quran və bar atmosferini
+                idarə edən peşə sahibidir. Yaxşı barmen həm mədəniyyət, həm də xidmət biliklərinə malik olur.</p>
+        </div>
+        <div class="tab-content" id="tips">
+            <h3> 💡 İş tapmaq üçün ipucları</h3>
+            <ul>
+                <li>CV-ni sadə və konkret hazırla.</li>
+                <li>İntervyuda özünü təbii apar.</li>
+                <li>LinkedIn və iş saytlarında aktiv ol.</li>
+                <li>Motivasiya məktubu əlavə et.</li>
+            </ul>
+        </div>
+        <div class="tab-content" id="cv">
+            <h3>📝 CV şablonları</h3>
+            <p>Peşəkar CV şablonlarını yükləyərək iş müraciətlərində istifadə edə bilərsiniz:</p>
+            <div class="cv-templates">
+                <div class="cv-card">Minimal CV</div>
+                <div class="cv-card">Kreativ CV</div>
+                <div class="cv-card">Peşəkar CV</div>
+            </div>
+        </div>
+        <div class="tab-content" id="jobs">
+            <h3>🔍 Vakansiyalar</h3>
+            <p>Ən son elanlar:</p>
+            <ul>
+                <li><b>Barmen</b> – Bakı, Lounge Bar</li>
+                <li><b>Ofisiant</b> – Gəncə, Restoran X</li>
+                <li><b>Resepsiyon</b> – Qəbələ, Otel Park</li>
+            </ul>
+        </div>
+    </section>
+    <section id="blog-section">
+        <h1>BLOQ</h1>
+        <p>Mixologiya, barmenlik və içkilər haqqında maraqlı məqalələr.</p>
+        <div class="tag-filter">
+            <button class="filter-btn active" data-tag="all">Hamısı</button>
+            <button class="filter-btn" data-tag="beginner">Başlanğıc səviyyə</button>
+            <button class="filter-btn" data-tag="tools">Texnikalar</button>
+            <button class="filter-btn" data-tag="career">Karyera</button>
+        </div>
+        <!-- cards -->
+        <div class="blog-container">
+            <div class="blog-card" data-tag="beginner">
+                <img src="https://www.shutterstock.com/image-photo/female-bartender-pouring-measuring-glass-600nw-1255733854.jpg"
+                    alt="Barmen picture">
+                <h3>🍸 Ən məşhur 10 kokteyl</h3>
+                <p>Klublarda və barlarda ən çox sifariş edilən klassik içkiləri tanı.</p>
+            </div>
+            <div class="blog-card" data-tag="tools">
+                <img src="https://members.solmar.com/blog/wp-content/uploads/2020/12/sophisticated-mixology-800x400.jpg"
+                    alt="Mixologiya">
+                <h3>📜 Mixologiyanın tarixi</h3>
+                <p>İçki sənətinin keçmişinə qısa bir baxış.</p>
+            </div>
+            <div class="blog-card" data-tag="career">
+                <img src="https://static.wixstatic.com/media/36cc70_4babcb777d00455eb89305e82c9851db~mv2_d_4928_3280_s_4_2.jpeg/v1/fill/w_630,h_419,al_c,q_80,usm_0.66_1.00_0.01/36cc70_4babcb777d00455eb89305e82c9851db~mv2_d_4928_3280_s_4_2.jpeg"
+                    alt="Barmen karyera">
+                <h3>💼 Barmen etikası</h3>
+                <p>Müştəri ilə davranış, peşə etikası və ünsiyyət qaydaları.</p>
+            </div>
+            <div class="blog-card" data-tag="beginner">
+                <img src="https://i.insider.com/5eb56cf0204ad357f66ddde4?width=1200&format=jpeg"
+                    alt="Kokteyl hazırlanması">
+                <h3>🍹 Kokteyl necə hazırlanır?</h3>
+                <p>Əsas kokteyl hazırlama texnikaları və addım-addım təlimat.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tools">
+        <h2> Alətlər və Resurslar</h2>
+        <p>Barmen üçün vacib avadanlıqlar, ölçülər və yüklənə bilən fayllar.</p>
+        <div class="tools-container">
+            <div class="tool-card">
+                <img src="https://i.pinimg.com/736x/3a/03/37/3a0337bb352a9e9bbfe4d5131233d84a.jpg" alt="shaker">
+                <h3>Əsas shaker modelləri</h3>
+                <p>Boston, Cobbler və Parisian shaker modellərinin fərqlərini öyrən.</p>
+                <button>Ətraflı bax</button>
+            </div>
+            <div class="tool-card">
+                <img src="https://images.insurancecanopy.com/u/2024/07/09143549/various-bar-equipment.webp"
+                    alt="bartools">
+                <h3>Bar üçün lazım olan avadanlıqlar</h3>
+                <p>Jigger, strainer, muddler və digər vacib alətlərin siyahısı.</p>
+                <button>Oxu</button>
+            </div>
+            <div class="tool-card">
+                <img src="https://m.media-amazon.com/images/I/71vlLMDODiL._AC_UF1000,1000_QL80_.jpg"
+                    alt="olcum cedveli">
+                <h3>Ölçü cədvəli</h3>
+                <p>1 shot, 1 oz, 1 cl kimi ölçülərin çevrilməsi üçün bələdçi.</p>
+                <button>Göstər</button>
+            </div>
+            <div class="tool-card">
+                <img src="https://i.pinimg.com/736x/77/ca/14/77ca1496a0c3b696b52e0f8aa5c662f6.jpg" alt="menu">
+                <h3>Bar menyusu şablonu (PDF)</h3>
+                <p>Peşəkar bar menyusu şablonunu pulsuz yüklə.</p>
+                <a href="menu-template.pdf" class="download-btn" download>📄 Yüklə</a>
+            </div>
+        </div>
+    </section>
+    <section class="community" id="community">
+        <h2 data-aos="fade-down">Cəmiyyət</h2>
+      
+        <!-- Sənin reseptin -->
+        <div class="share-recipe" data-aos="fade-up">
+          <h3>🍸 Sənin reseptin</h3>
+          <p>Öz kokteyl reseptini paylaş, adın saytda görünsün!</p>
+      
+          <form id="recipeForm">
+            <input type="text" placeholder="Ad Soyad" required>
+            <input type="text" placeholder="Kokteyl adı" required>
+            <textarea placeholder="Tərkibi və hazırlanma qaydası..." required></textarea>
+            <button type="submit">Paylaş</button>
+          </form>
+        </div>
+      
+        <!-- Forum -->
+        <div class="forum" data-aos="fade-up">
+          <h3>💬 Forum / Şərhlər</h3>
+      
+          <div class="comment-box">
+            <input type="text" placeholder="Adınız">
+            <textarea placeholder="Fikrini yaz..."></textarea>
+            <button>Göndər</button>
+          </div>
+      
+          <div class="comments-list">
+            <div class="comment">
+              <strong>Rauf:</strong> Məncə Mojito üçün ən vacib şey təzə nanədir 🌿
+            </div>
+            <div class="comment">
+              <strong>Aysel:</strong> Tərəfdaşlığa açığam, reseptləri paylaşaq 😄
+            </div>
+          </div>
+        </div>
+      
+        <!-- Ayın barmeni -->
+        <div class="bartender-month" data-aos="zoom-in">
+          <h3>🏆 Ayın Barmeni</h3>
+          <div class="bartender-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT6mOaP4Bop4edWDjm_G3OkqZmQfcjxNhUKlQ&s" alt="Ayın Barmeni">
+            <div class="info">
+              <h4>Elvin Q.</h4>
+              <p>“Tropical Dream” kokteyli ilə qalib!</p>
+              <button>Bütün reseptləri gör</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="products">
+        <h1>Məhsullarımız</h1>
+        <p>Kokteyl hazırlamaq üçün lazım olan hər şeyi burada tap!</p>
+        <button> <a href="./product.html">Ətraflı gör</a></button>
+      </section>
+      <footer id="Contact">
+        <div class="footer_logo">
+            <img src="./ Cocktail Bar Logo.png" alt="">
+            <address>Ünvan:Bakı ş. H.Cavid pr.23 </address>
+            <p> Telefon: +994 77 555 00 33</p>
+            <p>Email:drinklab@gmail.com</p>
+        </div>
+        <div class="footer_about">
+            <h4>Haqqında</h4>
+            <p>Haqqımızda</p>
+            <p>Mağazada tap</p>
+            <p>Kateqoriyalar</p>
+            <p>Bloqlar</p>
+        </div>
+        <div class="footer_custumer">
+            <h4>Müştəri məmnunuyyəti</h4>
+            <p>Yardım </p>
+            <p>Necə əldə edə bilərəm  </p>
+            <p>Sifarişinizi İzləyin</p>
+            <p>Korporativ & Toplu Satınalma </p>
+            <p>Geri dönüşlər</p>
+        </div>
+        <div class="messajes">
+            <h4>Məktub</h4>
+            <p>Ən son xəbərləri və təklifləri əldə etmək üçün bülletenimizə abunə olun.</p>
+            <form action="">
+                <input type="email" placeholder="Enter your email">
+                <button type="submit">Abunə olun</button>
+            </form>
+            <div class="socials">
+                <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                <a href=""><i class="fa-brands fa-twitter"></i></a>
+                <a href=""><i class="fa-brands fa-pinterest-p"></i></a>
+                <a href=""><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

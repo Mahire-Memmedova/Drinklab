@@ -1,0 +1,141 @@
+[
+    {
+      "name": "Mango Banana Smoothie",
+      "image": "https://i.pinimg.com/736x/e5/25/2c/e5252ccb4eb4e740bbcee2407c485e50.jpg",
+      "description": "Mango və bananla zəngin, kremli smoothie.",
+      "ingredients": [
+        "1 ədəd mango (soyulmuş və dilimlənmiş)",
+        "1 ədəd banan",
+        "200 ml süd",
+        "1 yemək qaşığı bal",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Strawberry Spinach Smoothie",
+      "image": "https://i.pinimg.com/736x/16/02/09/1602095739fab22d708efb0dd6b0e62a.jpg",
+      "description": "Çiyələk və ispanaqla hazırlanmış sağlam smoothie.",
+      "ingredients": [
+        "150 qram təzə çiyələk",
+        "1 ovuc ispanaq",
+        "200 ml süd və ya badam südü",
+        "1 yemək qaşığı bal",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Pineapple Coconut Smoothie",
+      "image": "https://i.pinimg.com/736x/57/bb/6f/57bb6f192457b475edee2b82b7935aed.jpg",
+      "description": "Ananas və kokos südü ilə tropik smoothie.",
+      "ingredients": [
+        "150 qram ananas",
+        "200 ml kokos südü",
+        "1 yemək qaşığı bal",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Blueberry Yogurt Smoothie",
+      "image": "https://i.pinimg.com/736x/f5/44/70/f54470dc26719d7f1c9345598022f82e.jpg",
+      "description": "Yay üçün ideal, yulaf və yaban mersini ilə smoothie.",
+      "ingredients": [
+        "100 qram yaban mersini",
+        "150 qram təbii qatıq",
+        "100 ml süd",
+        "1 yemək qaşığı bal",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Green Detox Smoothie",
+      "image": "https://i.pinimg.com/736x/f9/03/36/f903364415d0046c7dd53103b6a9b9fd.jpg",
+      "description": "İspanaq, kərəviz və alma ilə detoks smoothie.",
+      "ingredients": [
+        "1 ovuc ispanaq",
+        "1 kərəviz sapı",
+        "1 ədəd alma",
+        "200 ml su",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Peach Ginger Smoothie",
+      "image": "https://i.pinimg.com/736x/b4/aa/40/b4aa40cb67f1aadacf8adb9711ac3951.jpg",
+      "description": "Şaftalı və zəncəfil ilə ədviyyatlı smoothie.",
+      "ingredients": [
+        "150 qram şaftalı",
+        "200 ml süd",
+        "1 çay qaşığı rəndələnmiş zəncəfil",
+        "1 yemək qaşığı bal",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Avocado Banana Smoothie",
+      "image": "https://i.pinimg.com/1200x/1f/5a/35/1f5a3500998525bb0327f4d3d9dbe534.jpg",
+      "description": "Avokado və bananla kremli, doyurucu smoothie.",
+      "ingredients": [
+        "1 ədəd avokado",
+        "1 ədəd banan",
+        "200 ml süd",
+        "1 yemək qaşığı bal",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Carrot Orange Juice",
+      "image": "https://i.pinimg.com/1200x/69/01/c7/6901c7a2e3942c55b9df5f0f55cf5948.jpg",
+      "description": "Təzə yerkökü və portağal şirəsi qarışığı.",
+      "ingredients": [
+        "3 ədəd yerkökü",
+        "2 ədəd portağal",
+        "1 çay qaşığı bal (istəyə görə)",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Watermelon Mint Juice",
+      "image": "https://i.pinimg.com/736x/a5/bf/d3/a5bfd35c49f793a336572e5aedcda967.jpg",
+      "description": "Qarpız və nanə ilə təravətli şirə.",
+      "ingredients": [
+        "300 qram qarpız",
+        "10 yarpaq nanə",
+        "1 yemək qaşığı limon suyu",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Beetroot Apple Juice",
+      "image": "https://i.pinimg.com/1200x/4e/47/b4/4e47b4caf537e12d18a6b9e816ecff4a.jpg",
+      "description": "Qırmızı çuğundur və alma ilə vitaminlə zəngin şirə.",
+      "ingredients": [
+        "1 ədəd orta ölçülü çuğundur",
+        "2 ədəd alma",
+        "1 yemək qaşığı limon suyu",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Cucumber Lemon Juice",
+      "image": "https://i.pinimg.com/1200x/db/5a/49/db5a49169a709dde0bea36264495ea3f.jpg",
+      "description": "Xiyar və limonla hazırlanmış təravətləndirici şirə.",
+      "ingredients": [
+        "1 ədəd xiyar",
+        "1 ədəd limon",
+        "1 yemək qaşığı bal",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Tomato Basil Juice",
+      "image": "https://i.pinimg.com/736x/da/21/03/da210362cd52b64dabca97f21d7328ef.jpg",
+      "description": "Pomidor və reyhan ilə dadlı və sağlam şirə.",
+      "ingredients": [
+        "3 ədəd pomidor",
+        "5 yarpaq reyhan",
+        "1 çay qaşığı duz",
+        "Buz"
+      ]
+    }
+  ]
+  

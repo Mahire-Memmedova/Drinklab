@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Mojito",
+    "ingredients": ["50 ml ağ rom", "6-8 nanə yarpağı", "25 ml limon suyu", "2 ç.q. şəkər", "Soda suyu", "Buz"],
+    "image": "https://i.pinimg.com/736x/cc/e0/a9/cce0a9a89611fee25da3d9ed39eab7b0.jpg",
+    "price": 8.5,
+    "description": "Təzə nanə və limonlu, sərinləşdirici kubalı klassik kokteyl."
+  },
+  {
+    "id": 2,
+    "name": "Margarita",
+    "ingredients": ["50 ml tekila", "25 ml triple sec", "25 ml limon suyu", "Duzlu kənar"],
+    "image": "https://i.pinimg.com/1200x/a3/5a/50/a35a50553317c852a02fd5458ef77d01.jpg",
+    "price": 9,
+    "description": "Tekila və limonun mükəmməl balansı ilə klassik Meksika içkisi."
+  },
+  {
+    "id": 3,
+    "name": "Pina Colada",
+    "ingredients": ["50 ml ağ rom", "30 ml kokos kremi", "90 ml ananas suyu", "Buz"],
+    "image": "https://i.pinimg.com/1200x/34/44/f4/3444f44fe5b9b42b1c085a5b5669562a.jpg",
+    "price": 10,
+    "description": "Kokos və ananasın tropik ləzzəti ilə şirin, kremli kokteyl."
+  },
+  {
+    "id": 4,
+    "name": "Cosmopolitan",
+    "ingredients": ["40 ml vodka", "15 ml triple sec", "30 ml zoğal suyu", "10 ml limon suyu"],
+    "image": "https://i.pinimg.com/1200x/c9/41/bd/c941bdad58a4f46a92f157842adf49ce.jpg",
+    "price": 9,
+    "description": "Qırmızı zoğal və vodka ilə turş-şirin, zərif içki."
+  },
+  {
+    "id": 5,
+    "name": "Daiquiri",
+    "ingredients": ["50 ml ağ rom", "25 ml limon suyu", "15 ml şəkər siropu"],
+    "image": "https://i.pinimg.com/1200x/ed/c6/8d/edc68d50ee906740a37391519ffd61ea.jpg",
+    "price": 8,
+    "description": "Sadə, təravətli və balanslı klassik rom kokteyli."
+  },
+  {
+    "id": 6,
+    "name": "Martini",
+    "ingredients": ["60 ml cin", "10 ml quru vermut", "Zeytun"],
+    "image": "https://i.pinimg.com/1200x/3d/a7/7f/3da77f900350ce7bd5b88f06bebb2301.jpg",
+    "price": 11,
+    "description": "Cin və vermutun güclü və zərif qarışığı – klassik zövq."
+  },
+  {
+    "id": 7,
+    "name": "Bloody Mary",
+    "ingredients": ["50 ml vodka", "90 ml pomidor suyu", "15 ml limon suyu", "Kərəviz duzu, istiot"],
+    "image": "https://i.pinimg.com/736x/9f/d0/d5/9fd0d524ab30f729be1e249d6b38ddde.jpg",
+    "price": 10,
+    "description": "Ədviyyəli və duzlu dadı ilə səhər klassikası."
+  },
+  {
+    "id": 8,
+    "name": "Tequila Sunrise",
+    "ingredients": ["50 ml tekila", "90 ml portağal suyu", "10 ml qrenadin"],
+    "image": "https://i.pinimg.com/1200x/88/06/39/88063919fd1f1e2c55bda788eac6606f.jpg",
+    "price": 9,
+    "description": "Rəngli laylara malik, portağal və qrenadin qarışığı."
+  },
+  {
+    "id": 9,
+    "name": "Long Island Iced Tea",
+    "ingredients": ["15 ml vodka", "15 ml cin", "15 ml rom", "15 ml tekila", "15 ml triple sec", "Kola"],
+    "image": "https://i.pinimg.com/1200x/63/bc/00/63bc0026d033ab73d481158e0885ae73.jpg",
+    "price": 12,
+    "description": "Güclü və təravətli — adında çay olsa da, çay yoxdur!"
+  },
+  {
+    "id": 10,
+    "name": "Negroni",
+    "ingredients": ["30 ml cin", "30 ml Campari", "30 ml qırmızı vermut"],
+    "image": "https://i.pinimg.com/1200x/53/6e/de/536ede7a8ea1a9b080d1fbfaa6fc27ff.jpg",
+    "price": 11,
+    "description": "Acı və aromatik italyan klassikası."
+  },
+  {
+    "id": 11,
+    "name": "Whiskey Sour",
+    "ingredients": ["50 ml viski", "25 ml limon suyu", "15 ml şəkər siropu"],
+    "image": "https://i.pinimg.com/1200x/c5/f2/b2/c5f2b27a2146e2394e1439c780f1ac42.jpg",
+    "price": 9.5,
+    "description": "Viski və limonun mükəmməl balansı."
+  },
+  {
+    "id": 12,
+    "name": "Mai Tai",
+    "ingredients": ["40 ml ağ rom", "20 ml tünd rom", "15 ml portağal likörü", "10 ml badam siropu"],
+    "image": "https://i.pinimg.com/1200x/73/da/a2/73daa2c98b75fd3e09c7bb981c9522c8.jpg",
+    "price": 10,
+    "description": "Tropik və şirin dadları ilə Karib ləzzəti."
+  },
+  {
+    "id": 13,
+    "name": "Gin Tonic",
+    "ingredients": ["50 ml cin", "100 ml tonik", "Limon"],
+    "image": "https://i.pinimg.com/736x/77/58/29/7758297ae4351494805fb58efea2864d.jpg",
+    "price": 8,
+    "description": "Sərin, yüngül və klassik gin içkisi."
+  },
+  {
+    "id": 14,
+    "name": "Old Fashioned",
+    "ingredients": ["50 ml viski", "1 şəkər kubu", "2 damcı bitter"],
+    "image": "https://i.pinimg.com/1200x/b0/56/76/b05676d989d14952af151066ae558fc6.jpg",
+    "price": 11,
+    "description": "Klassik və güclü viski kokteyli."
+  },
+  {
+    "id": 15,
+    "name": "Cuba Libre",
+    "ingredients": ["50 ml rom", "100 ml kola", "10 ml limon suyu"],
+    "image": "https://i.pinimg.com/1200x/8f/8a/50/8f8a50f73f831a01efb963481a18a9f4.jpg",
+    "price": 8.5,
+    "description": "Rom və kolanın sadə, lakin sevilən qarışığı."
+  },
+  {
+    "id": 16,
+    "name": "Blue Lagoon",
+    "ingredients": ["40 ml vodka", "20 ml Blue Curacao", "100 ml limonad"],
+    "image": "https://i.pinimg.com/1200x/96/d0/fd/96d0fdf7cc6ecac74fadbe3dfbeb0996.jpg",
+    "price": 9,
+    "description": "Parlaq mavi rəngi ilə tropik və şirin içki."
+  },
+  {
+    "id": 17,
+    "name": "Sex on the Beach",
+    "ingredients": ["40 ml vodka", "20 ml şaftalı likörü", "40 ml portağal suyu", "40 ml zoğal suyu"],
+    "image": "https://i.pinimg.com/1200x/10/0d/80/100d80a46319cbd718991c5832907b27.jpg",
+    "price": 9.5,
+    "description": "Meyvəli və şirin, dəniz sahili havasında kokteyl."
+  },
+  {
+    "id": 18,
+    "name": "Caipirinha",
+    "ingredients": ["60 ml cachaça", "1 limon", "2 ç.q. şəkər"],
+    "image": "https://i.pinimg.com/1200x/e7/4e/8c/e74e8cc02168fbf46f0c25a8da4fa67d.jpg",
+    "price": 8.5,
+    "description": "Braziliya klassikası — təbii turş və təzə dad."
+  },
+  {
+    "id": 19,
+    "name": "Aperol Spritz",
+    "ingredients": ["60 ml Aperol", "90 ml prosecco", "30 ml soda suyu"],
+    "image": "https://i.pinimg.com/1200x/1d/b4/ea/1db4ea508311f59b2a795085c0313015.jpg",
+    "price": 10,
+    "description": "Acı, köpüklü və parlaq narıncı rəngli içki."
+  },
+  {
+    "id": 20,
+    "name": "White Russian",
+    "ingredients": ["50 ml vodka", "25 ml qəhvə likörü", "25 ml qaymaq"],
+    "image": "https://i.pinimg.com/1200x/1b/fd/1e/1bfd1e536125da7b752552019a592244.jpg",
+    "price": 9.5,
+    "description": "Kremli və şirin, qəhvə ətirli klassik kokteyl."
+  }
+]

@@ -1,0 +1,170 @@
+[
+    {
+      "name": "Virgin Mojito",
+      "image": "https://i.pinimg.com/1200x/62/a9/58/62a9583c7d290613be74992b61faf81f.jpg",
+      "description": "Təzə nanə və limon suyu ilə hazırlanmış alkoqolsuz Mojito.",
+      "ingredients": [
+        "10 yarpaq nanə",
+        "1 limon",
+        "2 çay qaşığı şəkər",
+        "Soda suyu",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Shirley Temple",
+      "image": "https://i.pinimg.com/1200x/2e/d0/5f/2ed05f7335e3df198861b7c42b826c8e.jpg",
+      "description": "Alkoqolsuz, zəngin və dadlı gənclər üçün klassik kokteyl.",
+      "ingredients": [
+        "150 ml zəncəfil limonadı",
+        "15 ml nar şərbəti",
+        "1 dilim portağal",
+        "Kiraz (əzəl)",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Cucumber Cooler",
+      "image": "https://i.pinimg.com/1200x/46/ad/72/46ad724609f6c8505f8aa6548a262bb5.jpg",
+      "description": "Təzə xiyar və limonla hazırlanmış sərinləşdirici kokteyl.",
+      "ingredients": [
+        "4 dilim xiyar",
+        "30 ml limon suyu",
+        "15 ml sadə şərbət",
+        "Soda",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Pineapple Ginger Punch",
+      "image": "https://i.pinimg.com/1200x/a2/13/b8/a213b8fd8dbc67058311b166c395f83a.jpg",
+      "description": "Ananas və zəncəfil ilə dadlandırılmış alkoqolsuz punch.",
+      "ingredients": [
+        "100 ml ananas şirəsi",
+        "50 ml zəncəfil limonadı",
+        "20 ml limon suyu",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Tropical Fizz",
+      "image": "https://i.pinimg.com/1200x/50/d5/67/50d567f74e86af3c6087a1a021b25d5c.jpg",
+      "description": "Alkoqolsuz, tropik meyvələrdən hazırlanmış qazlı kokteyl.",
+      "ingredients": [
+        "50 ml portağal suyu",
+        "50 ml ananas suyu",
+        "30 ml limon suyu",
+        "Soda",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Strawberry Lemonade",
+      "image": "https://i.pinimg.com/1200x/4b/89/f1/4b89f15aa2f55cf2a36c4fbf435051b2.jpg",
+      "description": "Təzə çiyələk və limonla hazırlanmış sərinləşdirici limonad.",
+      "ingredients": [
+        "100 ml limonad",
+        "5-6 təzə çiyələk",
+        "15 ml sadə şərbət",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Watermelon Cooler",
+      "image": "https://i.pinimg.com/1200x/28/2a/1f/282a1f79fcb80bdda5d5dadf1ab26134.jpg",
+      "description": "Təzə qarpız və nanə ilə hazırlanmış sərinləşdirici içki.",
+      "ingredients": [
+        "150 ml qarpız suyu",
+        "10 yarpaq nanə",
+        "15 ml limon suyu",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Apple Fizz",
+      "image": "https://i.pinimg.com/1200x/8e/d0/df/8ed0df75d1a57e3b49ee578df29d1bd6.jpg",
+      "description": "Alma suyu və qazlı suyun birləşməsi ilə hazırlanmış təravətli içki.",
+      "ingredients": [
+        "100 ml alma suyu",
+        "Soda",
+        "1 dilim limon",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Virgin Pina Colada",
+      "image": "https://i.pinimg.com/736x/a6/fb/9a/a6fb9a1169c84908133351f40682ab98.jpg",
+      "description": "Kokos südü və ananas suyu ilə hazırlanmış alkoqolsuz Pina Colada.",
+      "ingredients": [
+        "100 ml ananas suyu",
+        "50 ml kokos südü",
+        "20 ml limon suyu",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Mango Mule",
+      "image": "https://i.pinimg.com/1200x/12/36/06/123606c89e2133f4a9b5e9e71c3324a1.jpg",
+      "description": "Mango suyu və zəncəfil limonadı ilə hazırlanmış sərinləşdirici kokteyl.",
+      "ingredients": [
+        "100 ml mango suyu",
+        "50 ml zəncəfil limonadı",
+        "15 ml limon suyu",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Citrus Sparkler",
+      "image": "https://i.pinimg.com/1200x/b5/15/fc/b515fcbd28ac078f2a13d115ca79dac7.jpg",
+      "description": "Qreypfrut, portağal və limonun qarışığı ilə hazırlanmış qazlı içki.",
+      "ingredients": [
+        "50 ml qreypfrut suyu",
+        "50 ml portağal suyu",
+        "30 ml limon suyu",
+        "Soda",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Peach Iced Tea",
+      "image": "https://i.pinimg.com/736x/a3/fb/02/a3fb02c5d5e126f078df2ac14e71b939.jpg",
+      "description": "Şaftalı çayı ilə hazırlanmış soyuq və dadlı içki.",
+      "ingredients": [
+        "150 ml soyuq şaftalı çayı",
+        "15 ml limon suyu",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Berry Lemon Spritz",
+      "image": "https://i.pinimg.com/736x/16/10/7f/16107f63f12c8c08c9d1c5e3f99ce81e.jpg",
+      "description": "Təzə meyvələr və limon suyu ilə hazırlanmış yüngül qazlı içki.",
+      "ingredients": [
+        "100 ml qarışıq giləmeyvə şirəsi",
+        "30 ml limon suyu",
+        "Soda",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Ginger Lemonade",
+      "image": "https://i.pinimg.com/736x/e4/84/22/e4842226f82277a5dab00b01ea0834fc.jpg",
+      "description": "Təzə zəncəfil və limonla hazırlanmış ev limonadı.",
+      "ingredients": [
+        "150 ml limonad",
+        "15 ml zəncəfil şərbəti",
+        "Buz"
+      ]
+    },
+    {
+      "name": "Coconut Lime Cooler",
+      "image": "https://i.pinimg.com/736x/8a/15/49/8a154969a6efb9fb1e976f343965c2fc.jpg",
+      "description": "Kokos suyu və təzə limon suyu ilə hazırlanmış sərinləşdirici kokteyl.",
+      "ingredients": [
+        "100 ml kokos suyu",
+        "20 ml limon suyu",
+        "Buz"
+      ]
+    }
+  ]
+  
